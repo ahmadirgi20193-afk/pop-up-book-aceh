@@ -8,22 +8,22 @@
 
   /* ---------- Data halaman ---------- */
   var PAGES = [
-    { title: 'Sampul Depan',                        img: 'assets/img/gambar1.jpg' },
-    { title: 'Tarian Tradisional Aceh',             img: 'assets/img/gambar2.jpg' },
-    { title: 'Musik Tradisional Aceh',              img: 'assets/img/gambar3.jpg' },
-    { title: 'Pakaian Adat Aceh',                   img: 'assets/img/gambar4.jpg' },
-    { title: 'Rumah Adat Aceh',                     img: 'assets/img/gambar5.jpg' },
-    { title: 'Permainan Tradisional Aceh',          img: 'assets/img/gambar6.jpg' },
-    { title: 'Kuis Mini: Yuk, Uji Pengetahuanmu!',  img: 'assets/img/gambar7.jpg' }
+    { title: 'Sampul Depan',                        img: 'gambar1.jpg' },
+    { title: 'Tarian Tradisional Aceh',             img: 'gambar2.jpg' },
+    { title: 'Musik Tradisional Aceh',              img: 'gambar3.jpg' },
+    { title: 'Pakaian Adat Aceh',                   img: 'gambar4.jpg' },
+    { title: 'Rumah Adat Aceh',                     img: 'gambar5.jpg' },
+    { title: 'Permainan Tradisional Aceh',          img: 'gambar6.jpg' },
+    { title: 'Kuis Mini: Yuk, Uji Pengetahuanmu!',  img: 'gambar7.jpg' }
   ];
   // Klip i (0-based) = animasi dari halaman i ke halaman i+1.
   var CLIPS = [
-    'assets/video/video1.mp4', // 1 -> 2 : sampul membuka
-    'assets/video/video2.mp4', // 2 -> 3
-    'assets/video/video3.mp4', // 3 -> 4
-    'assets/video/video4.mp4', // 4 -> 5
-    'assets/video/video5.mp4', // 5 -> 6
-    'assets/video/video6.mp4'  // 6 -> 7
+    'video1.mp4', // 1 -> 2 : sampul membuka
+    'video2.mp4', // 2 -> 3
+    'video3.mp4', // 3 -> 4
+    'video4.mp4', // 4 -> 5
+    'video5.mp4', // 5 -> 6
+    'video6.mp4'  // 6 -> 7
   ];
   var LAST = PAGES.length - 1;
 
