@@ -201,7 +201,7 @@ body.is-fs .tool .ic-exit { display: block; }
 
 /* Petunjuk di sampul */
 .hint {
-  position: absolute; z-index: 6; left: 50%; bottom: 5%;
+  position: absolute; z-index: 6; left: 50%; bottom: 27%;
   transform: translateX(-50%);
   display: inline-flex; align-items: center; gap: .55em; white-space: nowrap;
   padding: .55em 1.3em .55em 1em; border-radius: 999px;
