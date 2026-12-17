@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3b25c">
+  <title>Ayo Mengenal Seni dan Budaya Aceh! – Buku Pop-up Digital Kelas III SD</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" href="assets/img/gambar1.jpg">
+</head>
+<body class="is-cover">
+
+  <!-- Latar: meja kayu hangat + hiasan -->
+  <div class="scene" aria-hidden="true">
+    <span class="bokeh b1"></span><span class="bokeh b2"></span><span class="bokeh b3"></span>
+    <span class="bokeh b4"></span><span class="bokeh b5"></span>
+    <div class="table"></div>
+  </div>
+
+  <header class="top">
+    <div class="pager" aria-label="Nomor halaman">
+      <span id="pageNow">1</span><span class="slash">/</span><span id="pageTotal">7</span>
+    </div>
+
+    <h1 class="sign" id="pageTitle" aria-live="polite">Sampul Depan</h1>
+
+    <div class="tools">
+      <button type="button" class="tool" id="btnSound" aria-label="Matikan suara" aria-pressed="false" title="Suara (M)">
+        <svg class="ic ic-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+        <svg class="ic ic-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.8 8.8 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+      </button>
+      <button type="button" class="tool" id="btnFull" aria-label="Layar penuh" title="Layar penuh (F)">
+        <svg class="ic ic-enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+        <svg class="ic ic-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="main" id="main">
+
+    <div class="nav nav-prev">
+      <button type="button" class="round prev" id="btnPrev" aria-label="Halaman sebelumnya" title="Sebelumnya (←)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5.5v13a1 1 0 0 1-1.52.85l-10.4-6.5a1 1 0 0 1 0-1.7l10.4-6.5A1 1 0 0 1 16 5.5z" transform="translate(2 0)"/></svg>
+      </button>
+      <span class="cap">Kembali</span>
+    </div>
+
+    <div class="holder" id="holder">
+      <div class="float">
+        <div class="book" id="book">
+          <div class="stage" id="stage">
+            <img class="still on" id="imgA" alt="" draggable="false">
+            <img class="still" id="imgB" alt="" draggable="false">
+            <!-- elemen <video> 1–6 disisipkan oleh js/app.js -->
+            <div class="hint" id="hint" role="button" tabindex="-1">
+              <span class="hand" aria-hidden="true">👆</span>
+              <span>Ketuk untuk membuka buku</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="tip" aria-hidden="true">Putar HP ke samping agar buku lebih besar 📱</p>
+
+    <div class="nav nav-next">
+      <button type="button" class="round next" id="btnNext" aria-label="Buka buku" title="Lanjut (→)">
+        <svg class="g-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.52.85l10.4-6.5a1 1 0 0 0 0-1.7l-10.4-6.5A1 1 0 0 0 8 5.5z" transform="translate(-2 0)"/></svg>
+        <svg class="g-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6.5 12 11V8c3.3 0 6 2.7 6 6s-2.7 6-6 6-6-2.7-6-6H4c0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8z"/></svg>
+      </button>
+      <span class="cap" id="capNext">Buka Buku</span>
+    </div>
+
+  </main>
+
+  <noscript><p class="noscript">Buku ini membutuhkan JavaScript agar dapat dibuka.</p></noscript>
+  <script src="js/app.js"></script>
+</body>
+</html>
